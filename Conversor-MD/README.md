@@ -1,10 +1,9 @@
 # 📄 Conversor e Tradutor de Documentos
 
-<!-- Salve um print da janela nesta pasta com o nome Tela.png e remova as marcas de comentário:
 <p align="center">
-  <img src="./Tela.png" alt="Janela do Conversor e Tradutor, com as abas Converter e Traduzir" width="800">
+  <img src="https://github.com/ArturMaia/Automacao/blob/main/Conversor-MD/Conversor.jpg" alt="CONVERTE" style="width: 350px; border-radius: 10px;"> 
 </p>
--->
+
 
 Automação em Python que **converte PDF e Markdown** nos dois sentidos e **traduz documentos inteiros**, vários de uma vez, em uma janela simples.
 
