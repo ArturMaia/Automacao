@@ -15,7 +15,7 @@
 
 ## 💡 Sobre
 
-Baixar vídeos, arrumar uma pasta bagunçada, diagnosticar um PC lento… tarefas pequenas que se repetem e tomam tempo. Este repositório reúne **scripts de automação em Python** que resolvem essas tarefas com poucos comandos, para você **trabalhar menos e fazer mais**.
+Acompanhar concursos públicos, baixar vídeos, arrumar uma pasta bagunçada, diagnosticar um PC lento… tarefas pequenas que se repetem e tomam tempo. Este repositório reúne **scripts de automação em Python** que resolvem essas tarefas com poucos comandos, para você **trabalhar menos e fazer mais**.
 
 ⚡ Rápido de usar &nbsp;•&nbsp; 🧱 Projetos independentes &nbsp;•&nbsp; 🆓 Código aberto
 
@@ -25,6 +25,7 @@ Baixar vídeos, arrumar uma pasta bagunçada, diagnosticar um PC lento… tarefa
 
 | | Projeto | O que faz |
 |:-:|---------|-----------|
+| 📰 | [**Concurseiro**](./Concurseiro) | Reúne concursos públicos de 97 fontes em um painel, sem repetição |
 | 📥 | [**Downloader-Youtube**](./Downloader-Youtube) | Baixa vídeos e áudios do YouTube |
 | 🗂️ | [**Organizador**](./Organizador) | Organiza arquivos e pastas automaticamente |
 | 🛠️ | [**Tecnico-PC**](./Tecnico-PC) | Ferramentas de apoio para diagnóstico e manutenção de PCs |
