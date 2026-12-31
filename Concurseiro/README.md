@@ -1,14 +1,23 @@
-# 📰 Noticiário Concurseiro
-
-<!-- Salve um print da janela nesta pasta com o nome Tela.png e remova as marcas de comentário:
 <p align="center">
-  <img src="./Tela.png" alt="Janela do Noticiário Concurseiro com a lista de concursos" width="800">
+  <img src="https://github.com/ArturMaia/Automacao/blob/main/Concurseiro/eu.jpg" alt="eu" style="width: 350px; border-radius: 10px;"> 
 </p>
--->
 
-Automação em Python que consulta **97 fontes** sobre concursos públicos, junta as notícias repetidas e mostra **uma linha por concurso** em um painel desktop.
+# 📰 Noticiário Concurseiro
+<p align="center">
+  <img src="https://github.com/ArturMaia/Automacao/blob/main/Concurseiro/tela.png" alt="tela" style="width: 750px; border-radius: 450px;"> 
+</p>
 
-A mesma seleção costuma aparecer em vários sites, com títulos e até prazos diferentes. O programa cruza essas publicações, indica quantos sites confirmam o prazo e avisa quando há divergência.
+Automação em Python que consulta **97 fontes** sobre concursos públicos, junta as notícias repetidas e mostra **uma linha por concurso** em um painel desktop. A mesma seleção costuma aparecer em vários sites, com títulos e até prazos diferentes. O programa cruza essas publicações, indica quantos sites confirmam o prazo e avisa quando há divergência.
+
+## 🖱️ Como usar
+
+1. Espere a atualização ou clique em **Atualizar agora**.
+2. Filtre por situação, local ou escolaridade.
+3. Clique em um concurso para ver os detalhes e as notícias.
+4. Clique na estrela para acompanhá-lo.
+5. Para procurar um órgão ou uma cidade, escreva o nome e clique em **Buscar na internet**.
+6. Use **Salvar lista para Excel** para exportar os concursos exibidos.
+
 
 ## ✨ Funcionalidades
 
@@ -23,14 +32,7 @@ A mesma seleção costuma aparecer em vários sites, com títulos e até prazos 
 
 ## 🔄 Como funciona
 
-```mermaid
-flowchart LR
-    A[Coleta nas fontes] --> B[Leitura e limpeza]
-    B --> C[Identificação do órgão]
-    C --> D[Agrupamento das repetições]
-    D --> E[Escolha do prazo por votação]
-    E --> F[Painel e CSV]
-```
+
 
 1. **Coleta:** baixa páginas e feeds RSS em paralelo, com uma página por vez em cada site.
 2. **Leitura:** extrai os dados com um leitor diferente para cada tipo de fonte.
@@ -75,14 +77,6 @@ python Noticiario-Concurseiro.py
 
 Na primeira vez, a lista começa vazia e é preenchida durante a busca.
 
-## 🖱️ Como usar
-
-1. Espere a atualização ou clique em **Atualizar agora**.
-2. Filtre por situação, local ou escolaridade.
-3. Clique em um concurso para ver os detalhes e as notícias.
-4. Clique na estrela para acompanhá-lo.
-5. Para procurar um órgão ou uma cidade, escreva o nome e clique em **Buscar na internet**.
-6. Use **Salvar lista para Excel** para exportar os concursos exibidos.
 
 ## ⚙️ Personalização
 
